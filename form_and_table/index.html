@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <h3 style="text-align: center; font-family: Arial, Helvetica, sans-serif; font-size: xx-large;">Register Now </h3>
+    <form action="#" method="post">
+      <label>Name: <input type="text" placeholder="Naruto Uzumaki" name="full_name"   required/> </label>
+      <br />
+      <label>Email: <input type="email" placeholder="yumyumRamen@gmail.com" name="email" required/></label>
+      <br />
+      <label>Phone:
+        <input
+          type="tel"
+          inputmode="numeric"
+          pattern="[0-9]{10}"
+          placeholder="9876543210"
+          required 
+          name="Phone_no"
+        /> </label
+      ><br />
+      <fieldset>
+      <legend> Gender:</legend>
+        <label><input  type="radio"  name="Gender" value="Male"/>Male </label>
+         <label><input  type="radio"  name="Gender" value="Female"/>Female </label>
+          <label><input  type="radio"  name="Gender" value="Other"/>Other </label>
+          </fieldset>
+       
+    
+    
+    
+      <br />
+      <fieldset> <legend> course:</legend>
+        <label> <input type="checkbox" name="subjects" value="web" checked /> Web
+          application Programming</label><br />
+        <label><input type="checkbox" name="subjects" value="python" /> Advance
+          Python for data science </label><br />
+        <label><input type="checkbox" name="subjects" value="database" />
+          Database</label><br />
+        <label><input type="checkbox" name="subjects" value="network" /> Computer
+          Network</label>
+      </fieldset>
+      <br />
+      <!-- here label points to desired input even if we click the text-->
+       <!-- name value for key value pair when submit-->
+
+      <label> Citizenship: <input type="file"  accept="image/ , .pdf" required /></label> <br />
+      <button type="submit">Send</button>
+    </form>
+  </body>
+</html>

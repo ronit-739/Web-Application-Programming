@@ -1,131 +1,108 @@
 <!doctype html>
 
 <html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>
-		My portfolio Website
-	</title>
-	<link rel="stylesheet" href="style.css">
-</head>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
+  <body>
+    <!--header-->
+    <header>
+      <nav class="navbar">
+        <h2 class="logo">My Portfolio</h2>
 
-<body>
-  <!--header-->
-<header >
-	<nav class="navbar"> 
-<h2 class="logo"> My Portfolio </h2>
+        <ul class="nav-links">
+          <li><a href="#Home">Home </a></li>
+          <li><a href="#About">About </a></li>
+          <li><a href="#Skills">Skills</a></li>
+          <li><a href="#Projects">Projects</a></li>
+          <li><a href="#Contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
-         <ul class="nav-links">
-<li><a href="#Home">Home </a> </li>
-<li><a href="#About">About </a></li>
-<li><a href="#Skills">Skills</a> </li>
-<li><a href="#Projects">Projects</a> </li>
-<li><a href="#Contact">Contact</a> </li>
-          </ul>
-    </nav>
-</header>
+    <main>
+      <section id="Home" class="hero">
+        <div class="hero-content">
+          <h1>Hello, I'm <span> Ronit Shrestha </span></h1>
+          <h2>Web Developer</h2>
+          <p>
+            Welcome to my personal portfolio. I am passionate about web
+            development and creating beautiful websites.
+          </p>
 
+          <a href="#Contact" class="btn"> Contact Me </a>
+        </div>
 
+        <div class="hero-image">
+          <img src="profile.png" alt="My Profile Photo" />
+        </div>
+      </section>
 
-<main>
-<section id="Home" class="hero"> 
-<div class="hero-content">
-<h1>
-Hello, I'm <span> Ronit Shrestha  </span> 
-</h1>
-<h2>Web Developer</h2>
-				<p>
-					Welcome to my personal portfolio.
-					I am passionate about web development
-					and creating beautiful websites.
-				</p>
+      <!-- About Section -->
+      <section id="About" class="section">
+        <h2>About me</h2>
+        <p>
+          I am a student interested in web development and programming. I enjoy
+          learning HTML, CSS, Javascript and modern web technologies. My goal is
+          to become a professional web developer.
+        </p>
+      </section>
+    </main>
 
-<a href="#Contact" class="btn"> Contact Me </a>
-</div>
+    <!--Skill Section -->
 
-<div class="hero-image">
-				<img src="profile.png"alt="My Profile Photo">
-</div>
+    <section id="Skills" class="section">
+      <h2>My Skills</h2>
 
+      <div class="skills-container">
+        <article class="skill-card">
+          <h3>HTML5</h3>
+          <p>Web page structure</p>
+        </article>
+        <article class="skill-card">
+          <h3>CSS</h3>
+          <p>Web page styling</p>
+        </article>
+        <article class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Interactive websites</p>
+        </article>
+        <article class="skill-card">
+          <h3>Python</h3>
+          <p>Programming</p>
+        </article>
+      </div>
+    </section>
 
+    <!-- Projects Section -->
+    <section id="Projects" class="section">
+      <h2>My Projects</h2>
+      <div class="projects-container">
+        <article class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>A responsive personal portfolio built using HTML and CSS.</p>
+        </article>
+        <article class="project-card">
+          <h3>To-Do-List</h3>
+          <p>A task management application using Javascript.</p>
+        </article>
+      </div>
+    </section>
+    <section id="Contact" class="contact">
+      <h2>Contact Me</h2>
 
-</section>
+      <p>Email:stharonit88@gmail.com</p>
+      <p>Phone: 9862000000</p>
 
+      <a href="mailto: stharonit88@gmail.com" class="email-btn"> Send Email </a>
 
-<!-- About Section -->
-	<section  id="About" class="section">
-			<h2>About me</h2>
-			<p>
-				I am a student interested in web development and programming. I enjoy learning HTML, CSS, Javascript and modern web technologies. My goal is to become a professional web developer.
-			</p>
-		</section>
-</main>
-
-
-
-
-<!--Skill Section -->
-
-<section id="Skills" class="section">
-<h2> My Skills </h2>
-
-
-<div class="skills-container">
-<article class="skill-card">
-	<h3>HTML5</h3>
-	<p>Web page structure</p>
-</article>
-<article class="skill-card">
-					<h3>CSS</h3>
-					<p>Web page styling</p>
-				</article>
-				<article class="skill-card">
-					<h3>JavaScript</h3>
-					<p>Interactive websites</p>
-				</article>
-				<article class="skill-card">
-					<h3>Python</h3>
-					<p>Programming</p>
-				</article>
-
-</div>
-</section>
-
-<!-- Projects Section -->
-		<section id = "Projects" class="section">
-			<h2>My Projects</h2>
-			<div class="projects-container">
-				<article class="project-card">
-					<h3>Portfolio Website</h3>
-					<p>A responsive personal portfolio built using HTML and CSS.</p>
-				</article>
-				<article class="project-card">
-					<h3>To-Do-List</h3>
-					<p>A task management application using Javascript.</p>
-				</article>
-                               
-			</div>
-		</section>
-<section id="Contact" class="contact">
-<h2> Contact Me </h2>
-
-<p>Email:stharonit88@gmail.com </p>
-<p> Phone: 9862000000 </p>
-
-
-<a href="mailto: stharonit88@gmail.com" class="email-btn"> Send Email </a>
-
-<footer>
-    <p> © 2026 Ronit Shrestha. All rights Reserved </p>
-
-</footer>
-
-
-</section>
-
-</body>
-
-
+      <footer>
+        <p>© 2026 Ronit Shrestha. All rights Reserved</p>
+      </footer>
+    </section>
+  </body>
 </html>
