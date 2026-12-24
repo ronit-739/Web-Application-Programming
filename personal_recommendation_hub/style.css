@@ -4,6 +4,7 @@ body{
     font-family: Arial, Helvetica, sans-serif;
 }
 
+
 .hero-text
 {
     font-family: Georgia, 'Times New Roman', Times, serif;
@@ -27,7 +28,8 @@ body{
 }
 .main-sec-title
 {
-   padding-left: 130px; font-size: 40px; margin-bottom: 20px; font-family: Georgia, 'Times New Roman', Times, serif; font-weight: bold;
+   padding-left: 190px; font-size: 40px; margin-bottom: 20px; font-family: Georgia, 'Times New Roman', Times, serif; font-weight: bold;
+   margin-top: 90px;
 }
 
 
@@ -36,6 +38,11 @@ body{
     max-width: 300px;
     margin: auto;
     padding: auto;
+}
+.latest-pick-accodian
+{
+    margin: 20px 120px;
+
 }
 
 
@@ -50,5 +57,84 @@ body{
     border-radius: 50%;
     object-fit: cover;
     margin-right: 15px;
+
+}
+
+#accordionExample .accordion-button {
+  background-color: #e9ecef;
+  color: #212529;
+}
+
+
+
+#accordionExample .accordion-body {
+  background-color: #fff;
+  color: #212529;
+}
+#accordionExample .accordion-button img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin-right: 12px;
+
+}
+
+footer{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    background-color: #212529;
+    margin-top: 30px;
+    padding: 10px;
+
+}
+
+.social-icons .fa-github {
+    color: #ffffff;
+}
+.social-icons .fa-github:hover {
+    color:  #0a66c2;
+}
+
+.social-icons .fa-linkedin {
+    color: #fff;
+}
+.social-icons .fa-linkedin:hover {
+    color: #0a66c2;
+}
+
+
+
+
+.contact-section {
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #F1F4EC;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 70%;
+}
+.contact-section form
+
+{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.contact-section p {
+    font-size: 20px;
+    color: #555;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.contact-section h3 {
+    font-size: clamp(30px, 2.5vw, 50px);
+    line-height: 1.2;
+    margin: auto;
+    color: #243322;
+    text-align: center
 
 }
