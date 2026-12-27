@@ -27,11 +27,11 @@ Full-page PNG outputs for every page in the navigation. Scroll down to view each
 
 ### Books
 
-![Books page expected output](./output/books.png)
+![Books page expected output](./output/book.png)
 
 ### Movies
 
-![Movies page expected output](./output/movies.png)
+![Movies page expected output](./output/movie.png)
 
 ### Contact
 
