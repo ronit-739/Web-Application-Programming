@@ -1,0 +1,11 @@
+.ToDoCard
+{
+    width: 600px;
+    height: 600px;
+    margin: auto;
+    margin-top:40px;
+}
+.ToDoHeading{
+    margin-left: 200px;
+
+}
