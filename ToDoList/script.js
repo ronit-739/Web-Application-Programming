@@ -1,6 +1,11 @@
+//jQuery is tailor-made for selecting HTML elements and performing some action on the element(s).
+
+
 $(document).ready(function () {
   let task = JSON.parse(localStorage.getItem("task")) || [];
   // load the task from local storage
+
+  //Document ready: wrap code in $(document).ready(function(){...}) so it runs only after the DOM is fully loaded
 
   //display task
   function displayTasks() {
